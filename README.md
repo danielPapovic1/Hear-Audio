@@ -45,6 +45,18 @@ folder to one of these:
 
 The tool must be installed first (see Install), since the skill only calls the `hear` command.
 
+## Ask your agent
+
+Name the command and the audio. Examples:
+
+| Say | Agent runs | You get |
+| --- | --- | --- |
+| "Use hear on `sfx/hit.wav` and show me the spectrogram" | `hear sfx/hit.wav` | stats + waveform/spectrogram PNG, explained |
+| "Use hear on `sfx/` and compare the sounds" | `hear sfx/` | stats + PNG per sound, comparison table (loudness, similarity, clashes) |
+| "Run hear stats on `sfx/` and tell me which sound is too quiet" | `hear stats sfx/` | numbers only, quickest |
+| "Run hear loop on `music/loop.ogg`, is it seamless?" | `hear loop music/loop.ogg` | clicks or jumps at the loop point |
+| "Use hear on `music/theme.ogg` from 30 to 45 s" | `hear music/theme.ogg --start 30 --end 45` | close-up of that part |
+
 ## Commands
 
 Path is a file or folder (default: current folder). Results go next to the audio:
