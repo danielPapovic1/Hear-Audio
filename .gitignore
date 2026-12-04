@@ -1,0 +1,22 @@
+System/
+tests/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.venv/
+
+# Test runner cache
+.pytest_cache/
+
+# Build leftovers (if you ever run uv build)
+dist/
+build/
+*.egg-info/
+
+# Sample audio and hear output
+audio-samples/
+*_hear/
+_hear_summary/
